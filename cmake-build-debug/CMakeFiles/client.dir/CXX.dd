@@ -1,0 +1,5 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/client.dir/client.cpp.obj: dyndep
+
+build CMakeFiles/client.dir/common/ttt.cpp.obj: dyndep
+

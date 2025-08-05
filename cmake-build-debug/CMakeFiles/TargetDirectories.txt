@@ -1,0 +1,5 @@
+C:/Users/Gebruiker/Documents/TicTacToe2/cmake-build-debug/CMakeFiles/server.dir
+C:/Users/Gebruiker/Documents/TicTacToe2/cmake-build-debug/CMakeFiles/client.dir
+C:/Users/Gebruiker/Documents/TicTacToe2/cmake-build-debug/CMakeFiles/all_targets.dir
+C:/Users/Gebruiker/Documents/TicTacToe2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Gebruiker/Documents/TicTacToe2/cmake-build-debug/CMakeFiles/rebuild_cache.dir

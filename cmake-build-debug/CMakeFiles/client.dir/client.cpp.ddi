@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/client.dir/client.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}
